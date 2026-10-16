@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="CardDef" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/card_def.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/cards/spells/rally/play.wav" id="2_play"]
+[ext_resource type="AudioStream" path="res://assets/cards/spells/rally/deploy.wav" id="3_deploy"]
+[ext_resource type="AudioStream" path="res://assets/cards/spells/rally/attack.wav" id="4_attack"]
+[ext_resource type="AudioStream" path="res://assets/cards/spells/rally/hit.wav" id="5_hit"]
+[ext_resource type="AudioStream" path="res://assets/cards/spells/rally/death.wav" id="6_death"]
+[ext_resource type="AudioStream" path="res://assets/cards/spells/rally/spell.wav" id="7_spell"]
+[ext_resource type="Texture2D" path="res://assets/cards/spells/rally/icon.svg" id="8_art"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Rally"
+id = "rally"
+display_name = "Rally"
+kind = 1
+cost = 3
+attack = 0
+health = 0
+text = "Give all your creatures +1/+1."
+icon = "wolf-howl"
+art = ExtResource("8_art")
+effect = "buff_team"
+value = 1
+target = 0
+sound_play = ExtResource("2_play")
+sound_deploy = ExtResource("3_deploy")
+sound_attack = ExtResource("4_attack")
+sound_hit = ExtResource("5_hit")
+sound_death = ExtResource("6_death")
+sound_spell = ExtResource("7_spell")

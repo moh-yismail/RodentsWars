@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CardDef" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/card_def.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/cards/relics/bone_shiv/play.wav" id="2_play"]
+[ext_resource type="AudioStream" path="res://assets/cards/relics/bone_shiv/deploy.wav" id="3_deploy"]
+[ext_resource type="AudioStream" path="res://assets/cards/relics/bone_shiv/attack.wav" id="4_attack"]
+[ext_resource type="AudioStream" path="res://assets/cards/relics/bone_shiv/hit.wav" id="5_hit"]
+[ext_resource type="AudioStream" path="res://assets/cards/relics/bone_shiv/death.wav" id="6_death"]
+[ext_resource type="AudioStream" path="res://assets/cards/relics/bone_shiv/spell.wav" id="7_spell"]
+[ext_resource type="Texture2D" path="res://assets/cards/relics/bone_shiv/icon.svg" id="8_art"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Bone Shiv"
+id = "bone_shiv"
+display_name = "Bone Shiv"
+kind = 2
+cost = 0
+attack = 1
+health = 1
+text = "Equip to your hero. Your hero attacks for 1 and loses 1 durability per strike."
+icon = "crossed-swords"
+art = ExtResource("8_art")
+effect = "none"
+value = 0
+target = 0
+deathrattle = "none"
+deathrattle_value = 0
+deathrattle_card = ""
+subtype = "none"
+sound_play = ExtResource("2_play")
+sound_deploy = ExtResource("3_deploy")
+sound_attack = ExtResource("4_attack")
+sound_hit = ExtResource("5_hit")
+sound_death = ExtResource("6_death")
+sound_spell = ExtResource("7_spell")

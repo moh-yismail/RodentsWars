@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CardDef" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/card_def.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/cards/creatures/scholar_rat/play.wav" id="2_play"]
+[ext_resource type="AudioStream" path="res://assets/cards/creatures/scholar_rat/deploy.wav" id="3_deploy"]
+[ext_resource type="AudioStream" path="res://assets/cards/creatures/scholar_rat/attack.wav" id="4_attack"]
+[ext_resource type="AudioStream" path="res://assets/cards/creatures/scholar_rat/hit.wav" id="5_hit"]
+[ext_resource type="AudioStream" path="res://assets/cards/creatures/scholar_rat/death.wav" id="6_death"]
+[ext_resource type="AudioStream" path="res://assets/cards/creatures/scholar_rat/spell.wav" id="7_spell"]
+[ext_resource type="Texture2D" path="res://assets/cards/creatures/scholar_rat/icon.jpg" id="8_art"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Scholar Rat"
+id = "scholar_rat"
+display_name = "Scholar Rat"
+kind = 0
+cost = 2
+attack = 1
+health = 3
+text = "Deathrattle: Draw a card."
+icon = "rat"
+art = ExtResource("8_art")
+effect = "none"
+value = 0
+target = 0
+deathrattle = "draw"
+deathrattle_value = 1
+deathrattle_card = ""
+subtype = "warrior"
+sound_play = ExtResource("2_play")
+sound_deploy = ExtResource("3_deploy")
+sound_attack = ExtResource("4_attack")
+sound_hit = ExtResource("5_hit")
+sound_death = ExtResource("6_death")
+sound_spell = ExtResource("7_spell")

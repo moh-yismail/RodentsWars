@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DeckDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/deck_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Rat Legion"
+display_name = "Rat Legion"
+hero_power = "mend"
+cards = Array[String](["alpha_rat", "alpha_rat", "beaver_bulwark", "beaver_bulwark", "bramble_thicket", "field_mouse", "field_mouse", "gnaw", "gnaw", "porcupine_guard", "porcupine_guard", "rabbit_lancer", "rabbit_lancer", "rally", "rally", "rat_raider", "rat_raider", "scurry", "scurry", "squirrel_slinger", "squirrel_slinger", "stampede", "stampede", "whetted_tail", "winter_mend", "winter_mend"])

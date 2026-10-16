@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DeckDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/deck_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Mouse Line"
+display_name = "Mouse Line"
+hero_power = "fireball"
+cards = Array[String](["beaver_bulwark", "beaver_bulwark", "blade_tail", "blade_tail", "bramble_thicket", "brood_mother", "brood_mother", "field_mouse", "field_mouse", "hedgehog_brute", "hedgehog_brute", "mending_mouse", "mending_mouse", "mouse_scout", "mouse_scout", "porcupine_guard", "porcupine_guard", "rat_raider", "rat_raider", "scholar_rat", "scholar_rat", "spark_squirrel", "spark_squirrel", "squirrel_slinger", "squirrel_slinger", "whetted_tail"])

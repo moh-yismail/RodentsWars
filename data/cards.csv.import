@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b3w2m3ow4ilfo"
+
+[deps]
+
+files=["res://data/cards.display.translation", "res://data/cards.kind.translation", "res://data/cards.subtype.translation", "res://data/cards.race.translation", "res://data/cards.cost.translation", "res://data/cards.attack.translation", "res://data/cards.health.translation", "res://data/cards.effect.translation", "res://data/cards.value.translation", "res://data/cards.target.translation", "res://data/cards.deathrattle.translation", "res://data/cards.deathrattle.translation", "res://data/cards.deathrattle.translation", "res://data/cards.text.translation"]
+
+source_file="res://data/cards.csv"
+dest_files=["res://data/cards.display.translation", "res://data/cards.kind.translation", "res://data/cards.subtype.translation", "res://data/cards.race.translation", "res://data/cards.cost.translation", "res://data/cards.attack.translation", "res://data/cards.health.translation", "res://data/cards.effect.translation", "res://data/cards.value.translation", "res://data/cards.target.translation", "res://data/cards.deathrattle.translation", "res://data/cards.deathrattle.translation", "res://data/cards.deathrattle.translation", "res://data/cards.text.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

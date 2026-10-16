@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="CardDef" load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/card_def.gd" id="1"]
+[ext_resource type="AudioStream" path="res://assets/cards/environments/bramble_thicket/play.wav" id="2_play"]
+[ext_resource type="AudioStream" path="res://assets/cards/environments/bramble_thicket/deploy.wav" id="3_deploy"]
+[ext_resource type="AudioStream" path="res://assets/cards/environments/bramble_thicket/attack.wav" id="4_attack"]
+[ext_resource type="AudioStream" path="res://assets/cards/environments/bramble_thicket/hit.wav" id="5_hit"]
+[ext_resource type="AudioStream" path="res://assets/cards/environments/bramble_thicket/death.wav" id="6_death"]
+[ext_resource type="AudioStream" path="res://assets/cards/environments/bramble_thicket/spell.wav" id="7_spell"]
+[ext_resource type="Texture2D" path="res://assets/cards/environments/bramble_thicket/icon.svg" id="8_art"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Bramble Thicket"
+id = "bramble_thicket"
+display_name = "Bramble Thicket"
+kind = 3
+cost = 1
+attack = 0
+health = 0
+text = "Your creatures have +1 attack while this is in play."
+icon = "acorn"
+art = ExtResource("8_art")
+effect = "aura_atk"
+value = 1
+target = 0
+subtype = "none"
+sound_play = ExtResource("2_play")
+sound_deploy = ExtResource("3_deploy")
+sound_attack = ExtResource("4_attack")
+sound_hit = ExtResource("5_hit")
+sound_death = ExtResource("6_death")
+sound_spell = ExtResource("7_spell")

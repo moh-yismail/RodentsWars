@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="HeroPowerDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/hero_power_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+resource_name = "Fireball"
+id = "fireball"
+display_name = "Fireball"
+effect = 0
+cost = 2
+value = 1
+icon = "fire_ball"
+text = "Deal 1 damage."
